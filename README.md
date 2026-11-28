@@ -16,6 +16,11 @@ When you look at the speaker, you see that the speaker arms are angled, this is 
 2. Then, navigate to your phone's Bluetooth settings, and then connect to the ESPeaker-V2 device.
 3. Play some music and enjoy!
 
+# PCB and Schematic Pictures:
+
+|<img width="2160" height="1326" alt="PCB_ESPeaker-V2-PCB_2026-11-28" src="https://github.com/user-attachments/assets/e036e0f1-106f-477d-ae6d-c7272929d63c" />|<img width="2390" height="1672" alt="SCH_ESPeaker-V2-Schematic_1-ESPeaker-V2-Schematic_2026-11-28" src="https://github.com/user-attachments/assets/7b70f8f4-df1e-481d-b834-c7f51aa4858c" />|
+|-|-|
+
 # Assembly Instructions:
 ### Speaker Assembly instructions:
 1. Solder wires to both of the speakers
