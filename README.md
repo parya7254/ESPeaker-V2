@@ -1,4 +1,7 @@
 # ESPeaker-V2
+
+<img width="923" height="775" alt="image" src="https://github.com/user-attachments/assets/16228bad-da89-4e1a-9ee2-989fc304acc4" />
+
 ESPeaker-V2 is an ESP32-powered Bluetooth speaker that features a powered wall dock! It also features stereo room-filling sound (and surround level sound for one person) and an extra bass design! This is based off of the ESPeaker V1, which did not have a PCB. This new version is thought out through the failiures of the first version to deliver amazing sound quality with punchy bass. There are 5 buttons on there so easily control your music and also a SSD1306 OLED display (128x64) to view your music at a glance!
 
 # How the Design Works:
